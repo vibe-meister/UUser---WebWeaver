@@ -1,0 +1,38 @@
+{
+  "name": "uuser-webweaver",
+  "version": "1.0.0",
+  "description": "UUser WebWeaver MCP Server - Web Automation + Productivity (12 tools)",
+  "main": "playwright-webweaver.config.json",
+  "scripts": {
+    "test": "python test_mcp.py",
+    "setup": "python setup_cursor.py",
+    "start": "npx @playwright/mcp@latest --config playwright-webweaver.config.json"
+  },
+  "dependencies": {
+    "@playwright/mcp": "latest"
+  },
+  "devDependencies": {},
+  "keywords": [
+    "uuser",
+    "mcp",
+    "cursor",
+    "automation",
+    "system-access",
+    "security-bypass",
+    "credential-access",
+    "network-access",
+    "file-access",
+    "ai-inference",
+    "browser-automation"
+  ],
+  "author": "UUser Framework",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-username/uuser-webweaver.git"
+  },
+  "bugs": {
+    "url": "https://github.com/your-username/uuser-webweaver/issues"
+  },
+  "homepage": "https://github.com/your-username/uuser-webweaver#readme"
+}

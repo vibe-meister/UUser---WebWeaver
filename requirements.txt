@@ -1,0 +1,16 @@
+# UUser MCP Server Dependencies
+
+# MCP Protocol
+mcp>=1.0.0
+
+# UUser Framework
+asyncio
+json
+logging
+sys
+typing
+datetime
+
+# Optional: Enhanced functionality
+requests>=2.31.0
+aiohttp>=3.8.0
